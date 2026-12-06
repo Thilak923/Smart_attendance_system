@@ -1,0 +1,135 @@
+/* Container Styling */
+.working-days-container {
+  width: 400px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+
+/* Month Selection Dropdown */
+.month-selector {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Date Picker Styling */
+.react-datepicker {
+  width: 100%;
+}
+
+.selected-day {
+  background-color: #007bff !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+/* Buttons */
+.action-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease-in-out;
+}
+
+.action-button:hover {
+  background: #0056b3;
+}
+
+/* Popup Modal */
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  z-index: 1000;
+}
+
+.popup h3 {
+  color: #333;
+}
+
+.popup p {
+  margin-bottom: 15px;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.popup-buttons button {
+  flex: 1;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease-in-out;
+}
+
+.confirm-btn {
+  background: #28a745;
+  color: white;
+}
+
+.confirm-btn:hover {
+  background: #218838;
+}
+
+.edit-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #c82333;
+}
+
+/* Overlay for Popup */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.hidden-day {
+  color: transparent; /* Make text disappear */
+  pointer-events: none; /* Prevent clicking */
+  /* visibility: hidden; */
+  visibility: visible;
+}
+
+.fetched-day {
+  background-color: #ff9800 !important; /* Orange for previously saved dates */
+  color: white;
+}
+
+.disabled-day {
+  color: lightgray;
+  pointer-events: none;
+}
+

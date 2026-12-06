@@ -1,0 +1,86 @@
+/* General Page Style */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0d47a1, #1a237e);
+}
+
+/* Login Box */
+.login-box {
+  background: #e3f2fd; /* Light blue solid background */
+  border-radius: 12px;
+  padding: 40px;
+  width: 350px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #0d47a1;
+}
+
+.login-box h1 {
+  font-size: 28px;
+  color: #1a237e;
+  margin-bottom: 20px;
+}
+
+/* Error Message */
+.error {
+  color: #ff5252;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Input Group */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #0d47a1;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #0d47a1;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #0d47a1;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #1a237e;
+}
+
+/* Stylish Login Button */
+.loginpage-login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #1a237e, #0d47a1);
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
